@@ -31,8 +31,9 @@ before its byte count went on the card.
 python3 main.py
 ```
 
-Writes the 1024×1024 card to `/output/entry.png` (or `./entry.png`
-outside the sandbox).
+Copies the finished 1024×1024 card (`entry.png`, drawn by
+`draw_card.py` with Pillow) to `/output/entry.png`, using only the
+standard library so it runs in the grader's pinned python image.
 
 ---
 
